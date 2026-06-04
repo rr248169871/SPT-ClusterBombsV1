@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "QrBPFz2sRqo=",
+  "success": true,
+  "projectFilePath": "E:\\work\\SVN_2022\\git 测试\\ClusterBombsV1\\ClusterBombsV1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rong\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\Rong\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

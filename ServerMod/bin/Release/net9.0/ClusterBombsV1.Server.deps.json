@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ClusterBombsV1.Server/1.0.0": {
+        "runtime": {
+          "ClusterBombsV1.Server.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ClusterBombsV1.Server/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

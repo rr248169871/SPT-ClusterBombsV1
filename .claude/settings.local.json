@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"E:/Games/EFT40087/\" 2>/dev/null | head -40)",
+      "Read(//e/Games/EFT40087/**)",
+      "Read(//e/Games/EFT40087/user/**)",
+      "Read(//e/Games/EFT40087/BepInEx/plugins/**)",
+      "Read(//e/Games/EFT40087/Aki_Data/**)",
+      "Bash(dotnet --version)",
+      "Bash(dotnet --list-sdks)"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "name": "Cluster Bombs V1",
+    "author": "兔子奶糖",
+    "version": "1.0.0",
+    "sptVersion": "~4.0.0",
+    "description": "集束手雷 - 扔出手雷后分裂为多个手雷，F12可配置分裂数量"
+}
